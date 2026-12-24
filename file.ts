@@ -1,5 +1,5 @@
-const plusNumbers = (arg: number) => {
+const plusNumbers = (arg: string) => {
   return Number(arg) + Number(arg);
 }
 
-console.log(`plusNumbers result: ${plusNumbers(1)}`);
+console.log(`plusNumbers result: ${plusNumbers('1')}`);
